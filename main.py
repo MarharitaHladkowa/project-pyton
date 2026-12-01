@@ -1,4 +1,4 @@
-numbers = [3, 7, 7, 2, 9, 5]
+numbers = [1, 4, 4, 6, 8, 8, 10]
 new_list = []
 numbers_total = sum(numbers) / len(numbers)
 for index in numbers:
