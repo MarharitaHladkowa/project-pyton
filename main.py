@@ -1,4 +1,4 @@
-numbers = [8, 3, 5, 3, 9]
+numbers = [12, 7, 7, 3, 18, 3, 18, 10]
 new_list = []
 numbers_total = sum(numbers) / len(numbers)
 for top in numbers:
