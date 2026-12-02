@@ -1,4 +1,4 @@
-def print_max(a, b):
+def print_max(a: int, b: int):
     if a > b:
         print(a, 'максимально')
     elif a == b:
@@ -11,3 +11,4 @@ print_max(3, 4)  # пряма передача значень
 x = 5
 y = 7
 print_max(x, y)  # передача змінних як аргументів
+
