@@ -1,7 +1,6 @@
-def modify_string(original: str) -> str:
-    original = "змінено"
-    return original
+def modify_list(lst: list) -> None:
+    lst.append(4)
 
-str_var = "оригінал"
-print(modify_string(str_var))  # виведе: змінено
-print(str_var)                # виведе: оригінал
+my_list = [1, 2, 3]
+modify_list(my_list)
+print(my_list)  # виведе: [1, 2, 3, 4]
