@@ -1,7 +1,7 @@
-def add_numbers(num1: int, num2: int) -> int:
-    sum = num1 + num2
-    return sum
+def greet(name: str) -> str:
+    return f"Привіт, {name}!"
 
-result = add_numbers(5, 10)
-print(result)  # Виведе: 15
+greeting = greet("Олексій")
+print(greeting)  # Виведе: Привіт, Олексій!
+
 
