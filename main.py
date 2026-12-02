@@ -1,6 +1,7 @@
-def is_even(num: int) -> bool:
-    return num % 2 == 0
+def modify_string(original: str) -> str:
+    original = "змінено"
+    return original
 
-check_even = is_even(4)
-print(check_even)  # Виведе: True
-
+str_var = "оригінал"
+print(modify_string(str_var))  # виведе: змінено
+print(str_var)                # виведе: оригінал
