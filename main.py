@@ -1,10 +1,7 @@
-def modify_list(lst: list) -> list:
-    lst = lst.copy()
-    lst.append(4)
-    return lst
+def factorial(n):
+    if n == 0: # базовий випадок
+        return 1
+    else:
+        return n * factorial(n-1) # рекурсивний випадок
 
-my_list = [1, 2, 3]
-new_list = modify_list(my_list)
-
-print(my_list)  # [1, 2, 3] — исходный список
-print(new_list) # [1, 2, 3, 4] — копия
+print(factorial(5)) # 
