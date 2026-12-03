@@ -1,6 +1,8 @@
-if work_experience == 1:
-    developer_type = "Junior"
-elif work_experience <= 5:
-    developer_type = "Middle"
-else:
-    developer_type = "Senior"
+num = int(input("Enter the integer (0 to 100): "))
+sum = 0
+
+while num >= 0:
+    sum += num
+    num -= 1
+
+print(sum)
