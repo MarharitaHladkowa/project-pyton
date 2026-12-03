@@ -1,8 +1,8 @@
-num = int(input("Enter the integer (0 to 100): "))
-sum = 0
+message = "Never argue with stupid people, they will drag you down to their level and then beat you with experience."
+search = "r"
+result = 0
+for index in message:
+    if index == search:
+        result += 1
 
-while num >= 0:
-    sum += num
-    num -= 1
-
-print(sum)
+print(f"The letter '{search}' appears {result} times in the message.")
