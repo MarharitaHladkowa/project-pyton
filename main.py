@@ -1,6 +1,9 @@
-is_next = None
-num = int(input("Enter the number of points: "))
-if num >=83:
-    is_next = True
-else: is_next = False
-print (is_next)
+work_experience = int(input("Enter your full work experience in years: "))
+
+if work_experience<=5  :
+    developer_type = "Middle"
+elif work_experience<=1:
+    developer_type = "Junior"
+else:
+    developer_type = "Senior"
+print(f"You are a {developer_type} developer.")
