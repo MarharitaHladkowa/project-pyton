@@ -10,8 +10,9 @@ def calculate_discounted_price(price, discount = 0):
 for ind in products:
     name = ind["name"]
     price = ind["price"]
-    discount= ind["discount", 0]
+    discount= ind["discount"]
 if name = name.append(name)or price=price.append(price) or discount=discount.append(discount)
 
-calculate_discounted_price()
-  
+calculate_discounted_price(name="сахар", price=50)
+
+  print (calculate_discounted_price(name="сахар", price=50))
