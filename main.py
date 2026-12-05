@@ -3,16 +3,15 @@ products = [
     {"name": "Масло", "price": 50, "discount": 0.05},
     {"name": "Сахар", "price": 60, "discount": 0.07}
 ]
-
+name = []
+price = []
 def calculate_discounted_price(price, discount = 0):
     return price * (1 - discount/100)
 for ind in products:
     name = ind["name"]
     price = ind["price"]
     discount= ind["discount", 0]
+if name = name.append(name)or price=price.append(price) or discount=discount.append(discount)
 
-print (finaly_price)
-
-
-
+calculate_discounted_price()
   
