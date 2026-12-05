@@ -11,7 +11,9 @@ for ind in products:
     name = ind["name"]
     price = ind["price"]
     discount= ind["discount"]
-    names = names.append(name)or prices=prices.append(price)
-
+    names.append(name)
+    prices.append(calculate_discounted_price(price, discount))
+print (names)
+print (prices)
 calculate_discounted_price(price=50, discount=0.1)
 print (calculate_discounted_price(price=50, discount=0.1))
