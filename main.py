@@ -1,5 +1,7 @@
 from datetime import datetime
 
-current_datetime = datetime.now()
-print(current_datetime.date())
-print(current_datetime.time())
+date_object = datetime.now().date()
+time_object = datetime.now().time()
+combined_datetime = datetime.datetime.combine(date_object, time_object)
+print(combined_datetime)
+
