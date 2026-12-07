@@ -1,9 +1,14 @@
-import datetime
+from datetime import datetime
 
-# Створення об'єкта datetime з конкретною датою і часом
-specific_datetime = datetime.datetime(2020, 1, 7, 14, 30, 15)
+# Створення об'єкта datetime
+now = datetime.now()
 
-print(specific_datetime)  # Виведе "2020-01-07 14:30:15"
+# Отримання номера дня тижня
+day_of_week = now.weekday()
+
+# Поверне число від 0 (понеділок) до 6 (неділя)
+print(f"Сьогодні: {day_of_week}")  
+
 
 
 
