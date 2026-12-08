@@ -1,10 +1,11 @@
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
-local_now = datetime.now()
-utc_now = datetime.now(timezone.utc)
+utc_time = datetime.now(timezone.utc)
 
-print(local_now)
-print(utc_now)  # Виведе поточний час в UTC
+# Створення часової зони для Східного часового поясу (UTC-5)
+eastern_time = utc_time.astimezone(timezone(timedelta(hours=-5)))
+# Перетворює час UTC в час Східного часового поясу
+print(eastern_time)  
 
 
 
