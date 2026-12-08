@@ -1,7 +1,9 @@
 import time
 
-current_time = time.time()
-print(f"Поточний час: {current_time}")
+print("Початок паузи")
+time.sleep(5)
+print("Кінець паузи")
+
 
 
 
