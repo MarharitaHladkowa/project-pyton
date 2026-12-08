@@ -1,12 +1,11 @@
-from datetime import datetime
+from datetime import datetime, timezone
 
-# Створення об'єкта datetime
-now = datetime.now()
+local_now = datetime.now()
+utc_now = datetime.now(timezone.utc)
 
-# Отримання ISO календаря
-iso_calendar = now.isocalendar()
+print(local_now)
+print(utc_now)  # Виведе поточний час в UTC
 
-print(f"ISO рік: {iso_calendar[0]}, ISO тиждень: {iso_calendar[1]}, ISO день тижня: {iso_calendar[2]}")
 
 
 
