@@ -1,11 +1,12 @@
 from datetime import datetime
 
-# Припустимо, у нас є дата у вигляді рядка
-date_string = "2023.03.14"
+# Поточна дата та час
+now = datetime.now()
 
-# Перетворення рядка в об'єкт datetime
-datetime_object = datetime.strptime(date_string, "%Y.%m.%d")
-print(datetime_object)  # Виведе об'єкт datetime, що відповідає вказаній даті та часу
+# Конвертація у формат ISO 8601
+iso_format = now.isoformat()
+print(iso_format)
+
 
 
 
