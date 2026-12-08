@@ -1,11 +1,11 @@
 from datetime import datetime
 
-# Поточна дата та час
-now = datetime.now()
+iso_date_string = "2023-03-14T12:39:29.992996"
 
-# Конвертація у формат ISO 8601
-iso_format = now.isoformat()
-print(iso_format)
+# Конвертація з ISO формату
+date_from_iso = datetime.fromisoformat(iso_date_string)
+print(date_from_iso)
+
 
 
 
