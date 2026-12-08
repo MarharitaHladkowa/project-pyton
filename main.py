@@ -3,10 +3,11 @@ from datetime import datetime
 # Створення об'єкта datetime
 now = datetime.now()
 
-# Використання isoweekday() для отримання дня тижня
-day_of_week = now.isoweekday()
+# Отримання ISO календаря
+iso_calendar = now.isocalendar()
 
-print(f"Сьогодні: {day_of_week}")  # Поверне число від 1 до 7, що відповідає дню тижня
+print(f"ISO рік: {iso_calendar[0]}, ISO тиждень: {iso_calendar[1]}, ISO день тижня: {iso_calendar[2]}")
+
 
 
 
