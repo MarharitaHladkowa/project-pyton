@@ -1,10 +1,13 @@
 from datetime import datetime
 
-iso_date_string = "2023-03-14T12:39:29.992996"
+# Створення об'єкта datetime
+now = datetime.now()
 
-# Конвертація з ISO формату
-date_from_iso = datetime.fromisoformat(iso_date_string)
-print(date_from_iso)
+# Використання isoweekday() для отримання дня тижня
+day_of_week = now.isoweekday()
+
+print(f"Сьогодні: {day_of_week}")  # Поверне число від 1 до 7, що відповідає дню тижня
+
 
 
 
