@@ -1,18 +1,11 @@
-fh = open("test.txt", "w+")
-fh.write("hello!")
+fh = open('text.txt', 'w')
+try:
+    # Виконання операцій з файлом
+    fh.write('Some data')
+finally:
+    # Закриття файлу в блоці finally гарантує, що файл закриється навіть у разі помилки
+    fh.close()
 
-position = fh.tell()
-print(position)  # 6
-
-fh.seek(1)
-position = fh.tell()
-print(position)  # 1
-
-fh.read(2)
-position = fh.tell()
-print(position)  # 3
-
-fh.close()
 
 
 
