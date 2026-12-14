@@ -1,6 +1,11 @@
 fh = open('test.txt', 'w')
-symbols_written = fh.write('hello!')
-print(symbols_written) # 6
+fh.write('hello!')
+fh.close()
+
+fh = open('test.txt', 'r')
+all_file = fh.read()
+print(all_file)  # 'hello!'
+
 fh.close()
 
 
