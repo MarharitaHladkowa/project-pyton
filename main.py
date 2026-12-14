@@ -1,15 +1,23 @@
-fh = open('test.txt', 'w')
-fh.write('hello!')
-fh.close()
+fh = open('test.txt', 'w+')
+print("Файл открыт")
 
-fh = open('test.txt', 'r')
+fh.write('first line\nsecond line\nthird line')
+print("Текст записан")
+
+fh.seek(0)
+print("Курсор перемещён")
+
 while True:
-    symbol = fh.read(1)
-    if len(symbol) == 0:
+    line = fh.readline()
+    print("Прочитано:", repr(line))
+
+    if not line:
         break
-    print(symbol)
+
+    print(line)
 
 fh.close()
+
 
 
 
