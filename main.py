@@ -1,6 +1,5 @@
-with open('raw_data.bin', 'wb') as fh:
-    fh.write(b'Hello world!')
-    print(fh)
+byte_str = 'some text'.encode()
+print(byte_str)
 
 
 
