@@ -1,6 +1,9 @@
-byte_array = bytearray(b"Hello World")
-string = byte_array.decode("utf-8")
-print(string)  # Виведе: 'Hello World'
+string1 = "Hello World"
+string2 = "hello world"
+if string1.lower() == string2.lower():
+    print("Рядки однакові")
+else:
+    print("Рядки різні")
 
 
 
