@@ -1,7 +1,10 @@
-import shutil
+from pathlib import PurePath
 
-# Створення ZIP-архіву з вмістом директорії 'my_folder'
-shutil.make_archive('example', 'zip', root_dir='my_folder')
+p = PurePath("/usr/bin/simple.jpg")
+print("Name:", p.name)  
+print("Suffix:", p.suffix) 
+print("Parent:", p.parent)
+
 
 
 
