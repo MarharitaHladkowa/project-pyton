@@ -1,10 +1,14 @@
 from pathlib import Path
+import time
 
-original_path = Path("documents/example.txt")
+file_path = Path("./picture/bot-icon.png")
 
-# Створює новий об'єкт Path з іншим ім'ям файлу
-new_path = original_path.with_name("report.txt")
-original_path.rename(new_path)
+# Час створення та модифікації
+creation_time = file_path.stat().st_ctime
+modification_time = file_path.stat().st_mtime
+
+print(f"Час створення: {time.ctime(creation_time)}")
+print(f"Час модифікації: {time.ctime(modification_time)}")
 
 
 
