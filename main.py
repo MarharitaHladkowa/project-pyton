@@ -1,9 +1,8 @@
-string1 = "Hello World"
-string2 = "hello world"
-if string1.lower() == string2.lower():
-    print("Рядки однакові")
-else:
-    print("Рядки різні")
+import shutil
+
+# Створення ZIP-архіву з вмістом директорії 'my_folder'
+shutil.make_archive('example', 'zip', root_dir='my_folder')
+
 
 
 
