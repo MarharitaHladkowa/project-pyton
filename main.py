@@ -1,12 +1,11 @@
 from pathlib import Path
 
-# Початковий шлях
-base_path = Path("/usr/bin")
+# Початковий шлях до файлу
+original_path = Path("documents/example.txt")
 
-# Додавання додаткових частин до шляху
-full_path = base_path / "subdir" / "script.py"
-
-print(full_path)  # Виведе: /usr/bin/subdir/script.py
+# Зміна імені файлу
+new_path = original_path.with_suffix(".md")
+print(new_path)
 
 
 
