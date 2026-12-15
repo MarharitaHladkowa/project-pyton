@@ -1,11 +1,10 @@
 from pathlib import Path
 
-# Початковий шлях до файлу
 original_path = Path("documents/example.txt")
 
-# Зміна імені файлу
-new_path = original_path.with_suffix(".md")
-print(new_path)
+# Створює новий об'єкт Path з іншим ім'ям файлу
+new_path = original_path.with_name("report.txt")
+original_path.rename(new_path)
 
 
 
