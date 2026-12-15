@@ -1,14 +1,15 @@
 from pathlib import Path
-import time
 
-file_path = Path("./picture/bot-icon.png")
+# Створення об'єкту Path для файлу
+file_path = Path('/path/to/file.txt')
 
-# Час створення та модифікації
-creation_time = file_path.stat().st_ctime
-modification_time = file_path.stat().st_mtime
+# Перевірка, чи файл існує, перш ніж видаляти
+if file_path.exists():
+    file_path.unlink()
+    print(f'Файл {file_path} було видалено')
+else:
+    print(f'Файл {file_path} не існує')
 
-print(f"Час створення: {time.ctime(creation_time)}")
-print(f"Час модифікації: {time.ctime(modification_time)}")
 
 
 
